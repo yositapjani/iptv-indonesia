@@ -8,6 +8,7 @@ Banten TV (720p) [Not 24/7],https://5bf7b725107e5.streamlock.net/bantentv/banten
 BMS TV (720p) [Not 24/7],https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8,PASS,OK
 BRTV (Indonesia) (720p),https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8,PASS,OK
 BTV (Indonesia) (1080p),https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8,PASS,OK
+Bungo TV (480p) [Not 24/7],https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8,PASS,OK
 Caruban TV (1080p),https://stream.carubantv.id/hls/0/stream.m3u8,PASS,OK
 CNBC Indonesia,https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8,PASS,OK
 CNN Indonesia,https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8,PASS,OK
@@ -23,6 +24,7 @@ I Am Channel (576p),https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3
 Indonesiana.TV (720p),https://tvstreamcast.com/indonesiana.m3u8,PASS,OK
 Jambi TV,https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8,PASS,OK
 Jawa Pos TV Jakarta (720p),http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8,PASS,OK
+Jek TV (720p) [Not 24/7],http://27.124.81.245:1935/jektv/myStream/playlist.m3u8,PASS,OK
 Jogja Istimewa TV (720p),http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8,PASS,OK
 JTV Kediri (1080p) [Not 24/7],http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8,PASS,OK
 Kawanua TV (720p),http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8,PASS,OK
@@ -36,12 +38,15 @@ Music Information Channel (720p),https://mic.siar.us/mic/live/mic.m3u8,PASS,OK
 Nabawi TV (720p),http://202.150.161.117:8000/play/NabawiTV,PASS,OK
 Nusantara TV (1080p),https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8,PASS,OK
 PONTV (720p),http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8,PASS,OK
+Radar Lampung TV (480p),https://www.streaming.radartv.co.id/hls/test.m3u8,PASS,OK
 Radar Tasikmalaya TV (720p) [Not 24/7],https://v2.siar.us/radartasikmalaya/live/playlist.m3u8,PASS,OK
 RCTV (Indonesia) (720p) [Not 24/7],https://v10.siar.us/rctv/live/playlist.m3u8,PASS,OK
 Rinjani TV,https://rinjanitv.cloud/hls/tvkabel.m3u8,PASS,OK
 Rodja TV (720p),https://rodjatv.com/rodjatv/live.m3u8,PASS,OK
 Salam TV (720p),https://live.salamtelevisi.com/hls/0/stream.m3u8,PASS,OK
 Salira TV (720p),https://live.salira.tv/p/3870/hybrid/play.m3u8,PASS,OK
+Sampit TV (720p) [Not 24/7],https://sampit-tv.siar.us/live/sampit-tv.m3u8,PASS,OK
+Sangaji TV (720p),https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8,PASS,OK
 SMTV (720p),https://e.siar.us/live/smtv.m3u8,PASS,OK
 Stara TV (720p),https://stream.staratv.id/hls/0/stream.m3u8,PASS,OK
 Stara TV Bandung (1080p),https://bandung.staratv.id/hls/0/stream.m3u8,PASS,OK
@@ -85,14 +90,20 @@ TVRI West Nusa Tenggara (720p),https://ott-balancer.tvri.go.id/live/eds/NTB/hls/
 TVRI West Papua (1080p),https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8,PASS,OK
 TVRI West Sulawesi (720p),https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8,PASS,OK
 TVRI West Sumatra (720p),https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8,PASS,OK
-TVRI Yogyakarta (720p),https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8,PASS,OK
 TVRI World (1080p),https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8,PASS,OK
+TVRI Yogyakarta (720p),https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8,PASS,OK
 U Channel,https://srs.u-channel.tv/live/uchannel-tv.m3u8,PASS,OK
 UGTV (720p),https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8,PASS,OK
 USM TV (1080p),https://play.fsa-stream.my.id/hls/siaran.m3u8,PASS,OK
 RTV,https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8,PASS,OK
 Magna Channel,https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8,PASS,OK
 TVRI Sport HD,https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8,PASS,OK
+TransTV HD,https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8,PASS,OK
+Trans7 HD,https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8,PASS,OK
+Kompas TV HD (Alt 2),https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8,PASS,OK
+iNews HD,https://cdn.pishow.tv/ott/live/411/master.m3u8,PASS,OK
+TVRI Nasional (HLS - Tanpa DRM),https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8,PASS,OK
+MDTV (Vision+),https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8,PASS,OK
 AFBTV Kupang (1080p) [Not 24/7],https://afbtv.siar.us/live/afbtv.m3u8,FAIL,probe gagal: https://afbtv.siar.us/live/afbtv.m3u8: Input/output error
 AKTV (1080p) [Not 24/7],https://akativi.siar.us/live/akativi.m3u8,FAIL,probe gagal: https://akativi.siar.us/live/akativi.m3u8: Server returned 404 Not Found
 Al Wafa Tarim (720p),https://ammedia.siar.us/ammedia/live/playlist.m3u8,FAIL,probe gagal: https://ammedia.siar.us/ammedia/live/playlist.m3u8: Server returned 404 Not Found
